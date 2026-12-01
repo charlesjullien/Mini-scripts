@@ -110,7 +110,8 @@ sudo env DEBIAN_FRONTEND=noninteractive \
     easyeffects \
     pavucontrol \
     imagemagick \
-    obs-studio
+    obs-studio \
+    gimp
 
 # ClamTk est facultatif : ne pas faire échouer toute
 # l'installation si le paquet n'existe pas dans les dépôts.
